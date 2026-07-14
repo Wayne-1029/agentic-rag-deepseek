@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: deepseek-agentic-rag
+    runtime: docker
+    plan: free
+    healthCheckPath: /health/ready
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: DEEPSEEK_BASE_URL
+        value: https://api.deepseek.com
+      - key: DEEPSEEK_MODEL
+        value: deepseek-v4-flash
+      - key: KNOWLEDGE_BASE_DIR
+        value: data/notes
+      - key: AGENT_MAX_STEPS
+        value: "8"
+      - key: CITATION_REPAIR_ATTEMPTS
+        value: "1"
+      - key: LOG_LEVEL
+        value: INFO

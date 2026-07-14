@@ -1,0 +1,15 @@
+.git
+.github
+.env
+.venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.ruff_cache
+.coverage
+htmlcov
+coverage.xml
+dist
+build
+evals/results/*.json
+docs/superpowers
