@@ -247,10 +247,6 @@ Deployment options and exact steps are documented in [`deploy/README.md`](deploy
 - Agent decisions are less deterministic than fixed top-k retrieval.
 - The current pure-Python grep should be replaced with ripgrep or hybrid retrieval for very large corpora.
 
-## Resume bullet
 
-After running the evaluation set and replacing the placeholders with measured numbers:
 
-> Built and deployed a DeepSeek-powered Agentic RAG service for engineering knowledge, implementing autonomous file discovery, regex retrieval, bounded source reading, Pydantic structured output, and exact line-level citation verification; added a 10-case offline evaluation harness, FastAPI API, non-root Docker image, and GitHub Actions CI with an 80% coverage gate, achieving **X%** evaluation pass rate at **Y ms** average latency.
 
-Do not put `X%` or `Y ms` on a resume until they come from a saved evaluation report.
